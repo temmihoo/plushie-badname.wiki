@@ -8,9 +8,15 @@ The 'test' folder holds the unit-test scripts for each module.
 ### NPM packages used
 
 [CoAP-NPM](https://www.npmjs.com/package/coap)
+
 [periodic-task](https://www.npmjs.com/package/periodic-task)
+
 [jshint](https://www.npmjs.com/package/jshint)
+
 [gulp](https://www.npmjs.com/package/gulp)
+
 [gulp-mocha](https://www.npmjs.com/package/gulp-mocha)
+
 [gulp-jshint](https://www.npmjs.com/package/gulp-jshint)
+
 [gulp-watch](https://www.npmjs.com/package/gulp-watch)
