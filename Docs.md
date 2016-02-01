@@ -1,0 +1,1 @@
+The system is written in Javascript/NodeJS. It uses CoAP protocol to connect to devices. It uses the [CoAP-NPM](https://www.npmjs.com/package/coap) package.
